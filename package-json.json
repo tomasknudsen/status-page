@@ -1,0 +1,12 @@
+{
+  "name": "payment-status-proxy",
+  "version": "1.0.0",
+  "description": "Proxy server for payment provider status pages",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
